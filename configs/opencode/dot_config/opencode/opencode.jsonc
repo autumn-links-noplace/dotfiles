@@ -30,5 +30,18 @@
     "general": {
       "disable": true
     }
+  },
+  "mcp": {
+    "servers": {
+      "open-pencil": {
+        "type": "local",
+        "command": [
+          "/opt/homebrew/bin/mise",
+          "exec",
+          "--",
+          "openpencil-mcp"
+        ]
+      }
+    }
   }
 }
